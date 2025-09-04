@@ -31,6 +31,8 @@ func main() {
 
 package main
 
+import "github.com/00mrqwerty00/datadiri/libs"
+
 func main() {
-	cetakTodo()
+	libs.cetakTodo()
 }
